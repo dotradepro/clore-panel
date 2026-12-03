@@ -54,6 +54,13 @@ curl -fsSL https://raw.githubusercontent.com/dotradepro/clore-panel/main/packagi
 
 ❤ Поддержать мои проекты можно на [GitHub Sponsors](https://github.com/sponsors/dotradepro) или [Ko-fi](https://ko-fi.com/dotradepro) — это именно поддержка, Pro там не продаётся.
 
+## 🔒 Данные и приватность
+
+Что панель отправляет разработчику, выбираете вы при первом запуске («Настройки → Обезличенная статистика»), выбор можно поменять в любой момент.
+Только при варианте «делиться всем» панель со своего сервера (не из браузера, без cookie и сторонних скриптов) отправляет
+обезличенную статистику использования в Google Analytics: какие вкладки открывают и какие действия нажимают (только название), версию, тариф, ОС и язык.
+Никогда не отправляются ключи, кошельки, адреса и имена серверов, суммы и содержимое запросов. Отдельно выключается там же.
+
 ## 📖 Документация
 
 Подробный мануал со скриншотами (установка на Linux и Windows, каждая вкладка, арбитраж, автоцена, Claude-помощник, FAQ) — в **[Wiki](https://github.com/dotradepro/clore-panel/wiki)**.
@@ -114,6 +121,13 @@ Then open the panel (Windows: the “Clore Panel” shortcut; Linux: **http://lo
 - Pro turns on by itself after payment — no key to enter.
 
 ❤ You can support my projects on [GitHub Sponsors](https://github.com/sponsors/dotradepro) or [Ko-fi](https://ko-fi.com/dotradepro) — that's pure support; Pro isn't sold there.
+
+## 🔒 Data & privacy
+
+You choose what the panel shares with the developer on first start ("Settings → Anonymous statistics") and can change it any time.
+Only with "share everything" does the panel send anonymous usage statistics to Google Analytics from its own server (not the browser,
+no cookies or third-party scripts): which tabs are opened and which actions are clicked (name only), version, plan, OS and language.
+Keys, wallets, server names and addresses, amounts and request contents are never sent. It can be switched off separately there.
 
 ## 📖 Documentation
 
